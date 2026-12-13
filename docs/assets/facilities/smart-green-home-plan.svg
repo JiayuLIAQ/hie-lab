@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1460" viewBox="0 0 726 803" role="img" aria-labelledby="title description">
+  <title id="title">NUS-CDL Smart Green Home floor plan</title>
+  <desc id="description">North is up. Along the south façade the living room, guest bedroom and master bedroom span 3340, 3300 and 3410 mm respectively. From the kitchen wall southwards the spans are 3715 mm to the passage, 1245 mm across the passage and 3950 mm to the south façade. WC 1 opens off the passage and WC 2 off the master bedroom. Each of the four main spaces has an air conditioner.</desc>
+  <metadata>Layout and dimensions adapted from the NUS BIOR Lab plan at https://maomaohu.net/research/living-testbeds/.</metadata>
+  <defs>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#172d38;font-weight:600;text-anchor:middle;font-size:25px}
+      .small{font-size:21px}
+      .key{font-size:20px;font-weight:400;fill:#384f5d}
+      .walls{fill:none;stroke:#193a50;stroke-width:6;stroke-linejoin:miter;stroke-linecap:square}
+      .light{fill:none;stroke:#698291;stroke-width:1.8}
+      .dimensions path{fill:none;stroke:#557892;stroke-width:1.6}
+      .dimensions .ticks{stroke:#003d7c;stroke-width:2.8}
+      .dimensions text{fill:#003d7c;font-variant-numeric:tabular-nums}
+    </style>
+    <pattern id="steps" width="60" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 1H60" stroke="#99aab3" stroke-width="1.6"/>
+    </pattern>
+    <g id="door">
+      <path d="M0 0V60" fill="none" stroke="#395b70" stroke-width="3.5"/>
+      <path d="M0 60A60 60 0 0 0 60 0" class="light"/>
+    </g>
+    <g id="window">
+      <rect x="0" y="-5" width="48" height="10" fill="#fff" stroke="#266a9c" stroke-width="2"/>
+      <path d="M0 0H48" stroke="#266a9c" stroke-width="2"/>
+    </g>
+    <g id="ac">
+      <rect width="45" height="13" rx="3" fill="#fff0d9" stroke="#c25e00" stroke-width="2.2"/>
+      <path d="M6 9H39" stroke="#c25e00" stroke-width="2.2"/>
+    </g>
+  </defs>
+  <rect width="726" height="803" fill="white"/>
+  <g transform="translate(20 80)">
+    <!-- The open kitchen, living room and passage share a continuous floor. -->
+    <path fill="#f0f6ec" d="M0 285H97V101H195V56H397V274H496V355H198V585H0Z"/>
+    <path fill="#edf4fa" d="M198 355H600V585H198Z"/>
+    <path fill="#fdf4e6" d="M397 56H496V274H397ZM496 195H574V245H600V355H496Z"/>
+    <path fill="#f0f2f3" d="M0 0H195V101H97V285H0Z"/>
+    <rect x="23" width="60" height="224" fill="url(#steps)" stroke="#99aab3" stroke-width="1.5"/>
+    <path d="M53 1V214m-7-10 7 10 7-10" fill="none" stroke="#526f7e" stroke-width="2.5"/>
+    <rect x="262" y="246" width="135" height="28" fill="#dce6d6" stroke="#849b83" stroke-width="2"/>
+    <!-- Exterior, service spaces, passage and bedroom walls. -->
+    <g class="walls">
+      <path d="M23 0H0V585H600V245H574V195H496V56H195V0H83" stroke-width="8"/>
+      <path d="M97 0V285H83M0 285H23M97 101H113M173 101H195V56"/>
+      <path d="M397 56V274H407M467 274H496M496 195V355"/>
+      <path d="M198 585V355H322M382 355H414M474 355H506M566 355H600M397 355V585"/>
+    </g>
+    <use href="#door" transform="translate(23 0) scale(1 -1)"/>
+    <use href="#door" transform="translate(23 285) scale(1 -1)"/>
+    <use href="#door" transform="translate(113 101)"/>
+    <use href="#door" transform="translate(407 274) scale(1 -1)"/>
+    <use href="#door" transform="translate(506 355) scale(1 -1)"/>
+    <use href="#door" transform="translate(382 355) scale(-1 1)"/>
+    <use href="#door" transform="translate(414 355)"/>
+    <!-- Glazing and wall-mounted air conditioners. -->
+    <use href="#window" transform="translate(269 56) scale(1.72 1)"/>
+    <use href="#window" transform="translate(496 122) rotate(90) scale(1.25 1)"/>
+    <use href="#window" transform="translate(510 195) scale(1.14 1)"/>
+    <use href="#window" transform="translate(0 365) rotate(90) scale(3.66 1)"/>
+    <use href="#window" x="84" y="585"/><use href="#window" x="144" y="585"/>
+    <use href="#window" x="213" y="585"/><use href="#window" x="333" y="585"/>
+    <use href="#window" x="407" y="585"/><use href="#window" x="462" y="585"/><use href="#window" x="517" y="585"/>
+    <use href="#ac" x="206" y="64"/>
+    <use href="#ac" transform="translate(190 365) rotate(90)"/>
+    <use href="#ac" x="329" y="362"/>
+    <use href="#ac" x="422" y="362"/>
+    <rect x="12" y="92" width="78" height="36" fill="#f0f2f3"/>
+    <text x="51" y="117" class="small">Stairs</text>
+    <text x="146" y="59" class="small">Lift</text>
+    <text x="265" y="150">Kitchen</text>
+    <text x="265" y="180">&amp; dining</text>
+    <text x="446" y="158" class="small">WC 1</text>
+    <text x="536" y="243" class="small">WC 2</text>
+    <text x="99" y="476">Living room</text>
+    <text x="298" y="461">Guest</text>
+    <text x="298" y="491">bedroom</text>
+    <text x="499" y="461">Master</text>
+    <text x="499" y="491">bedroom</text>
+    <g transform="translate(558 14)">
+      <text y="-39" class="small">N</text>
+      <path d="M0-28 14 13 0 5-14 13Z" fill="#fff" stroke="#193a50" stroke-width="2.2"/>
+      <path d="M0-28V5L-14 13Z" fill="#193a50"/>
+    </g>
+    <!-- Dimension chains follow the reference plan. The stair and lift projection is outside the vertical chain. -->
+    <g class="dimensions">
+      <path d="M0 597V625M198 597V625M397 597V625M600 597V625M-7 616H607"/>
+      <path class="ticks" d="M-6 622l12-12M192 622l12-12M391 622l12-12M594 622l12-12"/>
+      <text x="99" y="650">3340</text>
+      <text x="297.5" y="650">3300</text>
+      <text x="498.5" y="650">3410</text>
+      <path d="M507 56H633M609 274H633M609 355H633M609 585H633M624 49V592"/>
+      <path d="M502 274H596" stroke-dasharray="5 4"/>
+      <path class="ticks" d="M618 62l12-12M618 280l12-12M618 361l12-12M618 591l12-12"/>
+      <text x="664" y="174">3715</text>
+      <text x="664" y="323">1245</text>
+      <text x="664" y="479">3950</text>
+    </g>
+    <use href="#window" x="1" y="690"/>
+    <text class="key" x="100" y="697">Window</text>
+    <use href="#ac" x="182" y="683"/>
+    <text class="key" x="310" y="697">Air conditioner</text>
+    <text class="key" x="686" y="685" style="text-anchor:end">Dimensions in mm</text>
+    <text class="key" x="686" y="709" style="text-anchor:end;font-style:italic">Not to scale</text>
+  </g>
+</svg>

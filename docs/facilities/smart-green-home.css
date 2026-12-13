@@ -1,0 +1,153 @@
+.home-tour{
+  display:grid;
+  grid-template-columns:minmax(0,.72fr) minmax(0,1.15fr);
+  grid-template-areas:"back back" "intro model" "rooms model";
+  grid-template-rows:auto auto 1fr;
+  gap:32px clamp(38px,5vw,82px);
+  align-items:start;
+  padding:30px 0 62px;
+}
+.return-link{grid-area:back;justify-self:start;display:flex;align-items:center;gap:10px;color:var(--blue);font-size:14px;font-weight:600}
+.return-link:hover,.home-tour figcaption a:hover{text-decoration:underline;text-underline-offset:4px}
+.tour-intro{grid-area:intro}
+.tour-location{font-size:14px;color:var(--blue);border-left:3px solid var(--orange);padding-left:12px}
+.tour-intro h1{margin:18px 0;font-size:clamp(36px,3.64vw,49px);line-height:1.13;letter-spacing:-.04em}
+.tour-intro h1 span{color:var(--blue);display:block}
+.tour-intro p:last-child,.study-layout div>p:not(.eyebrow){color:var(--muted);font-size:16px;line-height:1.8}
+.tour-rooms{grid-area:rooms}
+.tour-rooms h2{font-size:13px;margin-bottom:14px}
+.tour-rooms details{border-top:1px solid var(--line)}
+.tour-rooms details:last-child{border-bottom:1px solid var(--line)}
+.tour-rooms summary{
+  display:flex;
+  align-items:center;
+  gap:15px;
+  padding:13px 0;
+  font-weight:600;
+  font-size:17px;
+  line-height:1.5;
+  list-style:none;
+  cursor:pointer;
+}
+.tour-rooms summary::-webkit-details-marker{display:none}
+.tour-rooms summary span{font-size:13px;letter-spacing:.04em;font-weight:700;color:#2f7047;width:21px}
+.tour-rooms summary::after{content:"+";margin-left:auto;font-size:20px;line-height:1;color:var(--blue);font-weight:400}
+.tour-rooms details[open] summary::after{content:"−"}
+.tour-rooms details[open] summary,.tour-rooms summary:hover{color:var(--blue)}
+.tour-rooms details[open] summary span{color:#ab5200}
+.tour-rooms details p{font-size:15px;color:var(--muted);line-height:1.75;margin:0 16px 18px 36px}
+.tour-rooms summary:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+
+.tour-model{grid-area:model}
+.view-bar,.views,.full-view,.views a{display:flex;align-items:center}
+.view-bar{justify-content:space-between;gap:12px;border-bottom:1px solid var(--line)}
+.views{gap:26px}
+.views a,.full-view{color:var(--muted);font-size:14px;font-weight:600;height:44px;justify-content:center}
+.views a[aria-pressed="true"]{color:var(--blue);box-shadow:inset 0 -3px var(--green)}
+.views a:hover,.full-view:hover{color:var(--blue)}
+.full-view{width:40px;color:var(--blue)}
+.drawing{aspect-ratio:2304/2039;display:grid;place-items:center;background:#e4e6e6;overflow:hidden}
+.drawing-bounds{position:relative;width:100%}
+.drawing img{width:100%;height:auto}
+.drawing[data-view="overhead"]{background:#e0e3e3}
+.drawing[data-view="overhead"] .drawing-bounds{width:88.5%}
+.drawing[data-view="plan"]{background:#fff}
+.drawing[data-view="plan"] .drawing-bounds{width:80%}
+.drawing[data-view="entrance"]{aspect-ratio:1584/1200}
+.drawing:not([data-view="entrance"])+figcaption .entrance-caption,
+.drawing[data-view="entrance"]+figcaption .layout-caption{display:none}
+.room-markers button{
+  position:absolute;
+  transform:translate(-50%,-50%);
+  display:grid;
+  place-items:center;
+  border:2px solid white;
+  border-radius:50%;
+  background:var(--blue);
+  color:#fff;
+  box-shadow:0 2px 8px #102d4652;
+  font-weight:700;
+  font-size:13px;
+  line-height:1;
+  width:34px;height:34px;
+  padding:0;cursor:pointer;
+}
+.room-markers button[aria-pressed="true"]{background:#aa4f00;box-shadow:0 0 0 5px #fff8,0 3px 8px #102d4652}
+.room-markers button:hover,.room-markers button:focus-visible{background:#256443}
+figcaption{font-size:13px;line-height:1.6;color:var(--muted);margin-top:12px}
+figcaption a{display:inline-block;color:var(--blue);font-weight:600}
+
+.study-layout{display:grid;grid-template-columns:1fr 1.08fr;align-items:center;gap:clamp(46px,7vw,110px);padding-block:68px}
+.study-layout .eyebrow{font-size:13px;color:#2f7047}
+.study-layout h2{font-size:clamp(29px,2.6vw,37px);line-height:1.22;letter-spacing:-.035em;margin:19px 0}
+.study-layout div>p+p{margin-top:16px}
+.study-layout img{width:100%}
+.tracer-study{border-top:1px solid var(--line)}
+.tracer-study h2,.tracer-results th{text-wrap:balance}
+@media(min-width:921px){
+  .tracer-study{grid-template-columns:1.08fr 1fr}
+  .tracer-results{grid-area:1/1}
+}
+.tracer-results table{width:100%;border-collapse:collapse;table-layout:fixed;text-align:left;font-size:14px;line-height:1.45}
+.tracer-results caption{text-align:left;font-size:19px;line-height:1.4;letter-spacing:-.02em;font-weight:600;margin-bottom:14px;text-wrap:balance}
+.tracer-results tr{border-bottom:1px solid var(--line)}
+.tracer-results :is(th,td){padding:12px 0 12px 16px}
+.tracer-results th:first-child{width:46%;padding-left:0}
+.tracer-results tbody th{font-weight:400}
+.tracer-results :is(th,td):nth-child(2){color:var(--blue)}
+.tracer-results :is(th,td):nth-child(3){color:#2f7047}
+.tracer-results td{font-weight:700;font-variant-numeric:tabular-nums}
+/* Both columns share a 0–40% scale. The values remain readable without the bars. */
+.tracer-results td::after{content:"";display:block;margin-top:5px;height:5px;background:linear-gradient(to right,currentColor calc(var(--ratio)*2.5%),#e4ebe7 0)}
+.site-photos{padding:58px 0;border-bottom:1px solid var(--line)}
+.site-photos>div{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:25px}
+.site-photos img{aspect-ratio:1.65;object-fit:cover;width:100%}
+.site-photos figure a,.study-layout figure a{display:block;cursor:zoom-in}
+
+@media (max-width:1100px){
+  .home-tour{grid-template-columns:1fr 1.22fr;gap:26px 34px}
+  .tour-model{align-self:center}
+  .study-layout{gap:36px;padding-block:50px}
+}
+@media (max-width:920px){
+  .home-tour{grid-template-columns:1fr;grid-template-rows:auto;grid-template-areas:"back" "intro" "model" "rooms";padding:26px 0 46px}
+  .tour-intro h1 span{display:inline}
+  .tour-intro h1{margin:14px 0;font-size:38px}
+  .tour-model{width:100%;max-width:680px;justify-self:center}
+  .study-layout{grid-template-columns:1fr;gap:28px}
+  .site-photos>div{gap:24px}
+}
+@media (max-width:600px){
+  .drawing[data-view="plan"]{aspect-ratio:1320/1460}
+  .drawing[data-view="plan"] .drawing-bounds{width:100%}
+  .home-tour{gap:22px;padding-top:20px}
+  .return-link,.tour-location,.views a{font-size:13px}
+  .tour-intro h1{font-size:clamp(28px,8vw,36px)}
+  .tour-intro h1 span{display:block}
+  .tour-intro p:last-child,.study-layout div>p:not(.eyebrow){font-size:15px}
+  .views{gap:clamp(10px,calc(12vw - 28px),18px)}
+  .views a{font-size:12px}
+  .view-bar{gap:4px}
+  .full-view{width:32px}
+  .room-markers button{width:28px;height:28px;font-size:11px}
+  .room-markers button[aria-pressed="true"]{box-shadow:0 0 0 3px #fffb,0 2px 6px #102d4652}
+  .tour-rooms summary{font-size:16px}
+  .tour-rooms details p{margin-right:0}
+  .study-layout,.site-photos{padding-block:40px}
+  .study-layout .eyebrow,figcaption{font-size:12px}
+  .tracer-results table{font-size:13px}
+  .tracer-results caption{font-size:17px}
+  .tracer-results :is(th,td){padding:10px 0 10px 9px}
+  .tracer-results th:first-child{width:43%}
+  .site-photos>div{grid-template-columns:1fr}
+}
+@media (max-width:360px){
+  .tracer-results th:first-child{width:40%}
+  .tracer-results thead,.tracer-study .text-link{font-size:12px}
+}
+@media print{
+  .return-link,.room-markers,.view-bar{display:none}
+  .tour-model{max-width:440px}
+  .home-tour{display:block}
+  .tour-rooms details,.tour-model,.study-layout,.site-photos{break-inside:avoid}
+}
