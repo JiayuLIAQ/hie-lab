@@ -53,9 +53,6 @@
 .drawing[data-view="overhead"] .drawing-bounds{width:88.5%}
 .drawing[data-view="plan"]{background:#fff}
 .drawing[data-view="plan"] .drawing-bounds{width:80%}
-.drawing[data-view="entrance"]{aspect-ratio:1584/1200}
-.drawing:not([data-view="entrance"])+figcaption .entrance-caption,
-.drawing[data-view="entrance"]+figcaption .layout-caption{display:none}
 .room-markers button{
   position:absolute;
   transform:translate(-50%,-50%);
@@ -125,9 +122,7 @@ figcaption a{display:inline-block;color:var(--blue);font-weight:600}
   .tour-intro h1{font-size:clamp(28px,8vw,36px)}
   .tour-intro h1 span{display:block}
   .tour-intro p:last-child,.study-layout div>p:not(.eyebrow){font-size:15px}
-  .views{gap:clamp(10px,calc(12vw - 28px),18px)}
-  .views a{font-size:12px}
-  .view-bar{gap:4px}
+  .views{gap:clamp(12px,5vw,22px)}
   .full-view{width:32px}
   .room-markers button{width:28px;height:28px;font-size:11px}
   .room-markers button[aria-pressed="true"]{box-shadow:0 0 0 3px #fffb,0 2px 6px #102d4652}

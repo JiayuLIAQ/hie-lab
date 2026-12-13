@@ -4,8 +4,7 @@
 const views = {
   cutaway:  { size: [2304,2039], pins: [[41.5,38.3],[34,71],[54.3,60.5],[79.8,52]] },
   overhead: { size: [2304,2304], pins: [[45.8,34.9],[19.9,72.8],[45.8,71.4],[82.7,77.1]] },
-  plan:     { size: [1320,1460], pins: [[30,38.2],[16.4,77],[43.8,77],[71.5,77]] },
-  entrance: { size: [1584,1200], pins: [] }
+  plan:     { size: [1320,1460], pins: [[30,38.2],[16.4,77],[43.8,77],[71.5,77]] }
 };
 const drawing = document.querySelector('.drawing');
 const modelImage = drawing.querySelector('img');
@@ -48,7 +47,6 @@ function displayView(link) {
   const name = 'Open full-size ' + link.textContent.toLowerCase() + ' in a new tab';
   fullView.title = name;
   fullView.setAttribute('aria-label', name);
-  markers.hidden = view.pins.length === 0;
   view.pins.forEach(([x, y], i) => {
     pins[i].style.left = x + '%';
     pins[i].style.top = y + '%';
